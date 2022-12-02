@@ -1,3 +1,4 @@
+# Translating
 Fiddleit wouldn't be available in other languages without help of our translators, and, what is crazy, that you can become one! You don't even need to have coding knowledge, because this is super easy. How to translate fiddleit to other languages:
 1. Fork this repo
 2. Move to the forked repo and find: /lang/en.php
