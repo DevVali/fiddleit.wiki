@@ -10,6 +10,7 @@ Fiddleit wouldn't be available in other languages without help of our translator
 2. The `"online code editor"` (second item) is content of the ID. This is what you see in our app and what you will translate. Please edit this text with translation to your language. 
 3. **Don't** remove the double-quotes. Please type the translation into the double-quotes.
 3. Example of translation to Slovak language: `"title" => "online editor kódu",`.
+4. Do this with every line. 
 
 Once you're finished with the translation, please submit a pull request. One of our contributors will review your translation.
 
