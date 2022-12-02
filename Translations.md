@@ -11,7 +11,6 @@ You don't even need extensive coding knowledge, you just need to know how to for
 4. Paste the raw content you copied from the `~/lang/en.php` to the file you created.
 5. You can finally start editing this file and translate it. 
 
-https://github.com/DevVali/fiddleit/wiki/_new
 ## Examples
 ```
 base: "x" => "y"
