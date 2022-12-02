@@ -1,1 +1,1 @@
-© 2022 fiddleit
+© 2022 fiddleit wiki
